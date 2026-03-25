@@ -97,6 +97,7 @@ public class UsuarioViewModel : INotifyPropertyChanged
 				ShowMessage();
 		}
 	}
+	//teste
 	public ICommand OptionCommand { get; }
 
 }
